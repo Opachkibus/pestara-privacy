@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pestara — Support</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #F0F4F8;
+      color: #1A1A2E;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      background: #1565C0;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .app-name { font-size: 22px; font-weight: 800; color: #1565C0; }
+    .app-sub { font-size: 13px; color: #666; }
+
+    h1 { font-size: 26px; font-weight: 800; color: #0D47A1; margin-bottom: 6px; }
+
+    .intro {
+      background: #E3F2FD;
+      border-left: 4px solid #1565C0;
+      border-radius: 0 10px 10px 0;
+      padding: 14px 16px;
+      font-size: 14px;
+      line-height: 1.7;
+      color: #1A3A6B;
+      margin-bottom: 32px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .card h2 { font-size: 16px; font-weight: 700; color: #1565C0; }
+    .card p { font-size: 14px; line-height: 1.75; color: #444; }
+
+    .email-btn {
+      display: inline-block;
+      margin-top: 14px;
+      background: #1565C0;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .email-btn:hover { background: #0D47A1; }
+
+    .faq-q {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1A1A2E;
+      margin-bottom: 4px;
+      margin-top: 16px;
+    }
+
+    .faq-q:first-of-type { margin-top: 0; }
+
+    .faq-a {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #555;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 12px;
+      color: #aaa;
+    }
+
+    a { color: #1565C0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="logo">🐛</div>
+      <div>
+        <div class="app-name">Pestara</div>
+        <div class="app-sub">Home pest solutions, simplified.</div>
+      </div>
+    </header>
+
+    <h1>Support</h1>
+    <p style="font-size:13px;color:#888;font-style:italic;margin-bottom:20px;">We typically respond within 1–2 business days.</p>
+
+    <div class="intro">
+      Have a question, found a bug, or want to request a new pest? We're here to help.
+    </div>
+
+    <!-- Contact -->
+    <div class="card">
+      <div class="card-header">
+        <div class="icon" style="background:#E3F2FD;">✉️</div>
+        <h2>Contact Us</h2>
+      </div>
+      <p>For bug reports, account issues, feature requests, or any other questions, email us directly and we'll get back to you as soon as possible.</p>
+      <a class="email-btn" href="mailto:opacorestudios@outlook.com">opacorestudios@outlook.com</a>
+    </div>
+
+    <!-- Request a pest -->
+    <div class="card">
+      <div class="card-header">
+        <div class="icon" style="background:#E8F5E9;">🐜</div>
+        <h2>Missing a Pest?</h2>
+      </div>
+      <p>Don't see the pest you're dealing with? Use the <strong>Request a Pest</strong> feature inside the app (Settings → Request a Pest) or email us the pest name and your region and we'll add it to the library.</p>
+    </div>
+
+    <!-- FAQ -->
+    <div class="card">
+      <div class="card-header">
+        <div class="icon" style="background:#FFF8E1;">❓</div>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <p class="faq-q">The AI assistant isn't identifying my pest correctly — what should I do?</p>
+      <p class="faq-a">Try taking a photo in better lighting with the pest clearly in focus. If the identification is still off, you can manually browse the pest library and use the Compare Photo tool to match it yourself.</p>
+
+      <p class="faq-q">My subscription isn't being recognized after purchase.</p>
+      <p class="faq-a">Go to Settings → Restore Purchases. If the issue persists, email us with your Apple ID (email only, never your password) and we'll look into it.</p>
+
+      <p class="faq-q">How do I cancel my subscription?</p>
+      <p class="faq-a">Subscriptions are managed through your Apple ID. Go to iPhone Settings → Apple ID → Subscriptions → Pestara → Cancel Subscription.</p>
+
+      <p class="faq-q">Does the app work without an internet connection?</p>
+      <p class="faq-a">Yes — the pest library, treatment plans, prevention guide, and all tracking features work fully offline. The AI assistant and Local Services finder require an internet connection.</p>
+
+      <p class="faq-q">Is my location data stored anywhere?</p>
+      <p class="faq-a">No. Your location is used only to determine your US region for pest relevance. Your precise coordinates are never stored or transmitted to our servers. See our <a href="index.html">Privacy Policy</a> for full details.</p>
+    </div>
+
+    <footer>
+      &copy; 2026 Pestara &nbsp;·&nbsp; <a href="index.html">Privacy Policy</a>
+    </footer>
+
+  </div>
+</body>
+</html>
